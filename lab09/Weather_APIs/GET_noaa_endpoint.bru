@@ -1,0 +1,20 @@
+meta {
+  name: Get NOAA Endpoint
+  type: http
+  seq: 2
+}
+
+get {
+  url: https://api.weather.gov/points/{{lat}},{{lon}}
+  body: none
+  auth: none
+}
+
+headers {
+  User-Agent: {{userAgent}}
+}
+
+vars:pre-request {
+  lat: 42.5763523
+  lon: -71.9952737
+}

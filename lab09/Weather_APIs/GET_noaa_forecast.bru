@@ -1,0 +1,15 @@
+meta {
+  name: GET_noaa_forecast
+  type: http
+  seq: 1
+}
+
+get {
+  url: https://api.weather.gov/gridpoints/BOX/38,105/forecast
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}

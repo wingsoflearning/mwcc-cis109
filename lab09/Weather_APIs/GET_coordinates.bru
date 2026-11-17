@@ -1,0 +1,21 @@
+meta {
+  name: Get Coordinates
+  type: http
+  seq: 1
+}
+
+get {
+  url: https://nominatim.openstreetmap.org/search?q=Gardner, MA&format=json&limit=1
+  body: none
+  auth: none
+}
+
+params:query {
+  q: Gardner, MA
+  format: json
+  limit: 1
+}
+
+headers {
+  User-Agent: {{userAgent}}
+}
