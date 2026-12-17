@@ -1,0 +1,12 @@
+{
+    "name": "Fin Bockle",
+    "strength": 14,
+    "dexterity": 12,
+    "hit_points": 55,
+    "armor_class": 12,
+    "inventory": [
+        "Shortsword"
+    ],
+    "level": 2,
+    "equipped_item": "Shortsword"
+}
